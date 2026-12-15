@@ -4,27 +4,27 @@
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 0.12 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
 | <a name="provider_null"></a> [null](#provider\_null) | n/a |
 
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [aws_cloudformation_stack.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/cloudformation_stack) | data source |
 | [aws_lb.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/lb) | data source |
 
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_AmiLookupLambdaArn"></a> [AmiLookupLambdaArn](#input\_AmiLookupLambdaArn) | Arn of the ami-lookup-id lambda. See https://github.com/plus3it/lookup-ami-ids for more details. | `string` | n/a | yes |
 | <a name="input_DomainDirectoryId"></a> [DomainDirectoryId](#input\_DomainDirectoryId) | ID of the AWS Directory Service domain, e.g. d-xxxxxxxxxx | `string` | n/a | yes |
 | <a name="input_PrivateSubnetIds"></a> [PrivateSubnetIds](#input\_PrivateSubnetIds) | Comma separated string of Private Subnet IDs where the RDGW instances will run | `list(string)` | n/a | yes |
@@ -60,7 +60,7 @@
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_rdgw-alb-security-group-id"></a> [rdgw-alb-security-group-id](#output\_rdgw-alb-security-group-id) | n/a |
 | <a name="output_rdgw-ec2-security-group-id"></a> [rdgw-ec2-security-group-id](#output\_rdgw-ec2-security-group-id) | n/a |
 | <a name="output_rdgw-load-balancer-dns"></a> [rdgw-load-balancer-dns](#output\_rdgw-load-balancer-dns) | n/a |
